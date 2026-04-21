@@ -1,0 +1,107 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.hammerhead-shark.swim": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"tail": {
+					"rotation": {
+						"0.0": {
+							"post": {
+								"vector": [0, "-math.sin(query.anim_time*180)*20", 0]
+							},
+							"lerp_mode": "catmullrom"
+						}
+					}
+				},
+				"head": {
+					"rotation": {
+						"vector": ["math.sin(query.anim_time*180)*5", 0, 0]
+					}
+				},
+				"left_fin": {
+					"rotation": {
+						"0.0": {
+							"post": {
+								"vector": [0, 0, "-math.sin(query.anim_time*180)*20"]
+							},
+							"lerp_mode": "catmullrom"
+						}
+					}
+				},
+				"right_fin": {
+					"rotation": {
+						"0.0": {
+							"post": {
+								"vector": [0, 0, "math.sin(query.anim_time*180)*20"]
+							},
+							"lerp_mode": "catmullrom"
+						}
+					}
+				},
+				"dorsal_fin": {
+					"rotation": {
+						"vector": ["-math.sin(query.anim_time*180)*5", 0, 0]
+					}
+				}
+			}
+		},
+		"animation.hammerhead-shark.idle": {
+			"loop": true,
+			"animation_length": 2,
+			"bones": {
+				"head": {
+					"rotation": {
+						"vector": ["-math.sin(query.anim_time*180)*5", 0, 0]
+					}
+				},
+				"left_fin": {
+					"rotation": {
+						"vector": [0, 0, "-math.sin(query.anim_time*180)*10"]
+					}
+				},
+				"right_fin": {
+					"rotation": {
+						"vector": [0, 0, "math.sin(query.anim_time*180)*10"]
+					}
+				}
+			}
+		},
+		"animation.hammerhead-shark.attack": {
+			"animation_length": 1,
+			"bones": {
+				"tail": {
+					"rotation": {
+						"vector": [0, "-math.sin(query.anim_time*3*180)*20", 0]
+					}
+				},
+				"left_fin": {
+					"rotation": {
+						"vector": [0, "-math.sin(query.anim_time*180)*20", 0]
+					}
+				},
+				"right_fin": {
+					"rotation": {
+						"vector": [0, "math.sin(query.anim_time*180)*20", 0]
+					}
+				},
+				"dorsal_fin": {
+					"rotation": {
+						"0.0": {
+							"vector": [-20, 0, 0]
+						},
+						"0.5": {
+							"vector": [0, 0, 0]
+						}
+					}
+				},
+				"jaw": {
+					"rotation": {
+						"vector": ["math.abs(math.sin(query.anim_time*270)*30)", 0, 0]
+					}
+				}
+			}
+		}
+	}
+}

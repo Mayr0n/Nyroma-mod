@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "xyz.nyroma.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"NyromaMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
